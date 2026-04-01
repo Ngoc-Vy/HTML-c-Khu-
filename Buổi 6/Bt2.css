@@ -1,0 +1,43 @@
+.logo{
+    background-color: aqua;
+    height: 200px;
+    width: 30%;
+}
+.header_header{
+    background-color: aquamarine;
+    height: 200px;
+    width: 70%;
+}
+.menu{
+    background-color: blue;
+    height: 200px;
+}
+.slider{
+    background-color: bisque;
+    height: 200px;
+}
+.left-sizebar{
+    background-color: blueviolet;
+    height: 200px;
+    width: 20%;
+}
+.content_contentcontent{
+    background-color: yellow;
+    height: 200px;
+    width: 60%;
+}
+.right-sizebar{
+    background-color: thistle;
+    height: 200px;
+    width: 20%;
+}
+.footer{
+    background-color: tomato;
+    height: 200px;
+}
+.header{
+display: flex;
+}
+.content{
+    display: flex;
+}

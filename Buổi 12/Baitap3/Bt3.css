@@ -1,0 +1,140 @@
+body {
+    background: url('hn5.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(255, 247, 247, 0.9);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #3a3679;
+}
+.nav-link {
+    text-decoration: none;
+    color: #27146b;
+    font-size: 16px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+.link {
+    text-decoration: none;
+    color:#360abc
+
+
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #1e0bce;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+    color: #f30505;
+}
+
+.nav-link:hover {
+    color: #fa0303; /* Slightly darker green on hover */
+}
+
+.link:hover {
+    color: #1d1591; /* Slightly darker green on hover */
+}
+
+.link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px ;
+    background-color: #14078a;
+    bottom: -5px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+
+.language {
+    font-size: 20px;
+    text-decoration: none;
+    color: #170683;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.main-content {
+    color: rgb(233, 5, 5);
+    padding: 50px;
+    text-shadow: 2px 2px 4px rgba(239, 5, 5, 0.793);
+}
+
+.main-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.main-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.pagination {
+    text-align: center;
+    padding: 80px;
+    display: flex;              /* Sử dụng flexbox */
+    justify-content: center;    /* Căn giữa theo chiều ngang */
+    align-items: center;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    background-color: #eeeaea;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active {
+    background-color: #3a3679;
+}
+
+.dot:hover {
+    background-color: #888;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,20 @@
+.D1 {
+    color: green;
+    font-size: 22px;
+    margin: 0;
+}
+
+.D2 {
+    color: red;
+    font-weight: bold;
+    margin: 0;
+}
+
+.D3 {
+    margin: 2px 0;
+
+}
+.D4>a:hover{
+	color:red;
+}
+	

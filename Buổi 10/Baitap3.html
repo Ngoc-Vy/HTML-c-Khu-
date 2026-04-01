@@ -1,0 +1,29 @@
+<html>
+    <head></head>
+    <body>
+
+    <input type="text" id="msg" placeholder="Nhập số">
+    <button name="ktraNto" onclick="kiemTraNguyenTo()">Kiểm tra nguyên tố</button>
+    <p id="ketqua"></p>
+
+    <script>
+        function kiemTraNguyenTo() {
+        let n = parseInt(document.getElementById("msg").value);
+        let ketQua = document.getElementById("ketqua");
+
+        if (isNaN(n) || n < 2) {
+            ketQua.innerText = "Không phải số nguyên tố.";
+            return;
+        }
+
+        for (let i = 2; i <= Math.sqrt(n); i++) {
+            if (n % i === 0) {
+                ketQua.innerText = "Không phải số nguyên tố.";
+                return;
+            }
+        }
+        ketQua.innerText = "Là số nguyên tố!";
+    }
+    </script>
+    </body>
+</html>

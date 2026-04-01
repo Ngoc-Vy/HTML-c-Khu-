@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chọn Quốc Gia</title>
+  <link rel="stylesheet" href="list.css">
+</head>
+<body>
+
+<div class="dropdown">
+  <div class="dropdown-toggle" onclick="toggleDropdown()">
+    Ship to
+    <img src="img/anh.jpg" alt="English"> Hoa Ki
+  </div>
+  <div class="dropdown-content" id="countryDropdown">
+    <div onclick="selectCountry('flags/vietnam.png')">
+      <img src="img/co.jpg" alt="Việt Nam"> Việt Nam
+    </div>
+    <div onclick="selectCountry('flags/japan.png')">
+      <img src="img/NB.jpg" alt="Nhật Bản"> Nhật Bản
+    </div>
+    <div onclick="selectCountry('flags/usa.png')">
+      <img src="img/canada.jpg" alt="canada"> Canada
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDropdown() {
+    document.getElementById("countryDropdown").classList.toggle("show");
+  }
+
+  function selectCountry(flagSrc) {
+    const img = document.querySelector(".dropdown-toggle img");
+    img.src = flagSrc;
+    document.getElementById("countryDropdown").classList.remove("show");
+  }
+
+  window.onclick = function(e) {
+    if (!e.target.closest(".dropdown")) {
+      document.getElementById("countryDropdown").classList.remove("show");
+    }
+  };
+</script>
+
+</body>
+</html>

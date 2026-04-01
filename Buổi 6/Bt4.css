@@ -1,0 +1,23 @@
+body {
+    
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.menu {
+    width: 200px;
+}
+
+.menu-item {
+    padding: 15px;
+    background-color: #0033cc; 
+    color: white;
+    border-bottom: 1px solid #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.menu-item.active {
+    background-color: red;
+    font-weight: bold;
+}
